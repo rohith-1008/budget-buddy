@@ -1,29 +1,41 @@
-# 💸 Budget Buddy - Personal Expense Tracker (Frontend)
+# 💸 Budget Buddy – Personal Expense Tracker (PWA)
 
-**Budget Buddy** is a feature-rich Progressive Web App (PWA) that helps you track your expenses, analyze spending habits with charts, and stay organized — all with a sleek, animated interface and dark/light theme support.
+![Budget Buddy Banner](./assets/banner.png) <!-- Replace with your own image -->
 
-![Budget Buddy Demo](./assets/demo-animation.gif) <!-- Replace with your actual GIF path -->
+**Budget Buddy** is a modern, interactive, installable expense tracking app built using vanilla **HTML, CSS, and JavaScript**. It's fully responsive, works offline (PWA), supports dark/light modes, and includes powerful features like CSV export and category-wise analytics.
 
----
-
-## 🚀 Features
-
-✨ **Interactive UI** with CSS animations  
-🌙 **Dark / Light Mode** toggle with local storage  
-📅 **Date Sorting & Filters**  
-📊 **Category-wise Analytics Chart** (Pie Chart)  
-🔁 **Export to CSV** with one click  
-📂 **Custom Categories** — Add your own!  
-💾 **LocalStorage** persistence (no backend needed)  
-📱 **Progressive Web App (PWA)** – Installable on mobile & desktop  
-📊 **Responsive Design** – Mobile-friendly layout
+![Demo Animation](./assets/budget-buddy-demo.gif) <!-- Replace with your actual GIF -->
 
 ---
 
-## 🖼️ Demo
+## ✨ Features
 
-> [🔗 Live Demo (GitHub Pages)](https://your-username.github.io/budget-buddy)  
-> *(Replace with actual URL after deploying)*
+- 🌙 Dark/Light Mode toggle with local storage support  
+- 📊 Category-wise analytics chart using Chart.js  
+- 📅 Date-based filtering & sorting  
+- ➕ Add your own custom categories  
+- 💾 Data stored locally (no backend required)  
+- 🔁 Export transactions to CSV  
+- 🧠 Responsive animations & smooth UI  
+- 📱 Fully Installable as a **PWA**
+
+---
+
+## 🌐 Live Demo
+
+🔗 [**Try Budget Buddy Live**](https://rohith-1008.github.io/budget-buddy)
+
+> Replace `your-username` with your actual GitHub username.
+
+---
+
+## 🖼️ Screenshots
+
+| Light Mode | Dark Mode |
+|------------|-----------|
+| ![Light](./assets/light-mode.png) | ![Dark](./assets/dark-mode.png) |
+
+> Place these images inside an `assets/` folder.
 
 ---
 
@@ -31,25 +43,16 @@
 
 - **HTML5**
 - **CSS3**
-- **JavaScript (Vanilla)**
-- **Chart.js** – For analytics chart  
-- **localStorage** – For data persistence  
-- **PWA** – With `manifest.json` and service workers
+- **JavaScript (ES6+)**
+- **Chart.js** for visual analytics  
+- **localStorage** for data persistence  
+- **PWA** (via manifest & service worker)
 
 ---
 
-## 🧪 Screenshots
+## ⚙️ Installation & Setup
 
-| Light Mode | Dark Mode |
-|------------|-----------|
-| ![Light Mode](./assets/light.png) | ![Dark Mode](./assets/dark.png) |
-
-> 💡 Place screenshots in a folder called `assets/` inside your project
-
----
-
-## 🛠️ Run Locally
-
-1. **Clone the repo**
+1. **Clone the repository**  
 ```bash
 git clone https://github.com/your-username/budget-buddy.git
+cd budget-buddy
